@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "acousticz",
+  "kind": "instrument",
+  "style": "physical-modeling",
+  "family": "Synth",
+  "tags": [
+    "guitar",
+    "strings",
+    "sequencer",
+    "chords",
+    "waveguide",
+    "polyphonic"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Acousticz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Acsz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/acousticz-arm32.so",
+  "file64": "VST/acousticz-arm64.so",
+  "description": "Acoustic guitar, played by chords. Eight chord pads, a touch strip over the drawn strings, a strum sequencer, a six-string picking sequencer and a song lane do the hard part; the strings are a physical model (no samples) with real chord shapes in ten tunings, six or twelve strings, palm muting, slides, squeaks and hammer-ons. Fourteen bodies from Dreadnought, Jumbo, Parlor and Classical to Banjo, Resonator, Oil Drum, Tea Kettle and Icebox.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
