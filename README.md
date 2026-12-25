@@ -42,7 +42,7 @@ with one hand and brush the strings with the other. Press the same function key 
 
 ## Status (honest)
 
-- **0.2.0, first public release** (2026-12-23). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
+- **0.2.1** (2026-12-25). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
 - The programs were written from how the engine works and levelled by measurement.
 - Tests (`tests/`): single notes within 1 cent from E2 to E5, strums on the beat at any block size, silence after loading, every program sounds, stays in range and ends, random use at 44.1 / 48 / 96 kHz with blocks of 1 to 512, no memory allocation while playing. Host simulator: no failures.
 - CPU on the PC, one core: about 2 % typical. An MPC is several times slower; no CPU figure has been taken on the hardware.
@@ -73,6 +73,7 @@ The `gz_*` files are shared by Acousticz, Electricz and Ampz. MIT, copyright 202
 
 ## Changes
 
+- **0.2.1** (2026-12-25): the chord list of the KEYS buttons shows its names on screen again (it was blank). Sound and saved projects are unchanged.
 - **0.2.0** (2026-12-23): first public release; adds the KEYS buttons for playing by hand (CHORD, STRINGS, NOTES).
 
 ## Contact

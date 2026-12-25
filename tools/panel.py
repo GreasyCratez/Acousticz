@@ -12,7 +12,7 @@ import gz_contract as C  # noqa: E402
 import gz_guitar_panel as GP  # noqa: E402
 from gz_contract import add, choice, col, page, params, pages  # noqa: E402,F401
 
-NAME, VERSION, UID = "Acousticz", "0.2.0", "Acsz"
+NAME, VERSION, UID = "Acousticz", "0.2.1", "Acsz"
 DESCRIPTION = (
     "Acoustic guitar, played by chords. Eight chord pads, a touch strip over the drawn strings, a strum sequencer, a "
     "six-string picking sequencer and a song lane do the hard part; the strings are a physical model (no samples) with "

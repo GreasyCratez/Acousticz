@@ -46,6 +46,7 @@ template <class R> static void byHand(R& rig, int strings)
         right += most == i && (gz::typeTones((int)rig.p->get(kc1t)) >> pc & 1); rig.block(128, { E::noteOff(0, 48 + 12 * oct + white[i]) });
     }
     std::snprintf(s, sizeof s, "STRINGS: the white keys are the strings, on notes of the chord (%d of %d)", right, 4 * strings); check(right == 4 * strings, s);
+    { std::string t; check(!rig.p->formatValue(kkeychord, 1, t) && !rig.p->formatValue(kkeymode, 1, t), "the Key Chord list has its names (the plugin does not blank them)"); }
     rig.open(); rig.p->set(kkeymode, 1); rig.p->set(kkeychord, 5); rig.block(128); rig.p->setProgram(5); rig.block(128); rig.block(128);
     check(rig.p->get(kkeymode) == 1 && rig.p->get(kkeychord) == 5, "a program leaves KEYS and its chord alone");
     rig.open(); rig.run(0.1); rig.p->set(kkeychord, 3); rig.block(128); check(rig.p->get(kkeymode) == 1 && rig.p->get(kkeychord) == 3, "choosing a chord for the keys turns CHORD on");
